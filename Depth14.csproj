@@ -1,11 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+   <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net48</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <AssemblyName>Depth14</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
+   <Compile Include="Program.cs"/>
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Drawing" />
     <None Update="DepthMap_14.dat" CopyToOutputDirectory="PreserveNewest" />

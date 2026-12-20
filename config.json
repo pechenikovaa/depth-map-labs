@@ -1,0 +1,35 @@
+{
+  "input": {
+    "file_name": "DepthMap_14.dat"
+  },
+  "output": {
+    "file_name": "Surface14.obj",
+    "format": "obj"
+  },
+  "reflection_model": {
+    "model": "lambert",
+    "kd": 0.78,
+    "ks": 0.65,
+    "ambient": 0.065,
+    "exponent": 76,
+    "roughness": 0.18,
+    "f0": 0.15
+  },
+  "light": {
+    "direction": [
+      -0.62,
+      0.22,
+      1
+    ],
+    "intensity": 1
+  },
+  "camera": {
+    "position": [
+      0.28,
+      -0.48,
+      1
+    ],
+    "z_scale": 0.04,
+    "zoom": 0.98
+  }
+}

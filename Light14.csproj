@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+   <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  <OutputType>WinExe</OutputType>
+  <TargetFramework>net48</TargetFramework>
+  <AssemblyName>Light14</AssemblyName>
+  <UseWindowsForms>true</UseWindowsForms>
+ </PropertyGroup>
+ <ItemGroup>
+   <Compile Include="Light14.cs"/>
+  <Reference Include="System.Drawing"/>
+  <Reference Include="System.Windows.Forms"/>
+  <Reference Include="System.Web.Extensions"/>
+  <None Update="config.json" CopyToOutputDirectory="PreserveNewest"/>
+  <None Update="DepthMap_14.dat" CopyToOutputDirectory="PreserveNewest"/>
+ </ItemGroup>
+</Project>
